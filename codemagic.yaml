@@ -2,16 +2,13 @@ workflows:
   android-release:
     name: Android Release Build
     instance_type: mac_mini_m1
-    max_build_duration: 60
+    max_build_duration: 120
     environment:
       node: 22.13.0
       java: 17
-      android_sdk: 36
     triggering:
       events:
         - push
-      branch:
-        - master
     scripts:
       - name: Install dependencies
         script: |
