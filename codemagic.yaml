@@ -6,6 +6,8 @@ workflows:
     environment:
       node: 22.13.0
       java: 17
+      groups:
+        - default
     triggering:
       events:
         - push
